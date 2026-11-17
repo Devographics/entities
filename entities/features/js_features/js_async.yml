@@ -1,8 +1,10 @@
 - id: async_await
+  webFeaturesId: async-await
   name: Async/Await
   mdn: /en-US/docs/Web/JavaScript/Reference/Statements/async_function
 
 - id: promises
+  webFeaturesId: promise
   name: Promises
   mdn: /en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
   tags:
@@ -39,6 +41,7 @@
       Promise.any(promises).then((value) => console.log(value));
 
 - id: top_level_await
+  webFeaturesId: top-level-await
   name: Top-level `await`
   mdn: /en-US/docs/Web/JavaScript/Reference/Operators/await
 

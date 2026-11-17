@@ -3,6 +3,7 @@
 #################################################
 
 - id: houdini_paint_api
+  webFeaturesId: paint
   name: Houdini Paint API
   mdn: /en-US/docs/Web/API/CSS_Painting_API
   caniuse: css-paint-api
@@ -17,6 +18,7 @@
     - css_javascript_apis
 
 - id: houdini_typed_om
+  webFeaturesId: css-typed-om
   name: Houdini Typed OM
   mdn:
   caniuse:

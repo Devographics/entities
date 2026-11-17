@@ -39,6 +39,7 @@
       }
 
 - id: overflow_anchor
+  webFeaturesId: overflow-anchor
   name: "`overflow-anchor`"
   mdn: /en-US/docs/Web/CSS/overflow-anchor
   caniuse: css-overflow-anchor
@@ -146,6 +147,7 @@
     - scroll(-| )?behavio(u)?r
 
 - id: scroll_padding
+  webFeaturesId: scroll-snap
   name: "`scroll-padding`"
   mdn: /en-US/docs/Web/CSS/scroll-padding
   caniuse: mdn-css_properties_scroll-padding

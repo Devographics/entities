@@ -10,15 +10,18 @@
   parentId: animations_issues
 
 - id: css_transforms
+  webFeaturesId: transforms2d
   mdn: /en-US/docs/Web/CSS/CSS_Transforms
   caniuse: transforms2d
 
 - id: css_animations
+  webFeaturesId: animations-css
   name: CSS Animations
   mdn: /en-US/docs/Web/CSS/CSS_Animations
   caniuse: css-animation
 
 - id: perspective
+  webFeaturesId: transforms3d
   name: "`perspective`"
   mdn: /en-US/docs/Web/CSS/perspective
   caniuse: mdn-api_cssperspective
@@ -126,6 +129,7 @@
     - html_missing_features
 
 - id: animation_timeline
+  webFeaturesId: scroll-driven-animations
   name: |
     `animation-timeline`
   mdn: en-US/docs/Web/CSS/animation-timeline

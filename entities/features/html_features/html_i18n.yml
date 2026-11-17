@@ -5,18 +5,22 @@
 #################################################
 
 - id: dir_attribute
+  webFeaturesId: dir
   name: |
     `dir` attribute
 
 - id: lang_attribute
+  webFeaturesId: lang-attr
   name: |
     `lang` attribute
 
 - id: ruby_rp_rt_elements
+  webFeaturesId: ruby
   name: |
     `<ruby>` , `<rp>` , `<rt>` elements
 
 - id: intl_datetimeformat
+  webFeaturesId: intl
   name: |
     `Intl.DateTimeFormat` API
   description: |
@@ -26,6 +30,7 @@
     - language_pain_points
 
 - id: intl_collator
+  webFeaturesId: intl
   name: |
     `Intl.Collator` API
   description: |
@@ -35,6 +40,7 @@
     - language_pain_points
 
 - id: intl_listformat
+  webFeaturesId: intl-list-format
   name: |
     `Intl.ListFormat` API
   description: |
@@ -42,6 +48,7 @@
   mdn: en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/ListFormat
 
 - id: intl_numberformat
+  webFeaturesId: intl
   name: |
     `Intl.NumberFormat`  API
   description: |
@@ -49,12 +56,14 @@
   mdn: en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat
 
 - id: intl_pluralrules
+  webFeaturesId: intl-plural-rules
   name: |
     `Intl.PluralRules` API
   description: |
     Facilitates language-sensitive pluralization rules.
 
 - id: intl_relative_time_format
+  webFeaturesId: intl-relative-time-format
   name: |
     `Intl.RelativeTimeFormat` API
   description: |
@@ -104,10 +113,12 @@
       title: Intl.LocaleMatcher proposal (Stage 1)
 
 - id: writing_modes_property
+  webFeaturesId: writing-mode
   name: |
     `writing-mode` CSS property
 
 - id: direction_property
+  webFeaturesId: layout-direction-override
   name: |
     `direction` CSS property
 

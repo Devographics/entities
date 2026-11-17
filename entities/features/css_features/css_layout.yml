@@ -231,6 +231,7 @@
     - style queries
 
 - id: object_view_box
+  webFeaturesId: object-view-box
   name: "`object-view-box`"
   example:
     language: css
@@ -309,6 +310,7 @@
   caniuse: mdn-css_properties_margin-trim
 
 - id: float
+  webFeaturesId: float-clear
   name: "`float`"
   mdn: /en-US/docs/Web/CSS/float
   caniuse: mdn-css_properties_float

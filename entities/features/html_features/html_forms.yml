@@ -5,6 +5,7 @@
 #################################################
 
 - id: form_element
+  webFeaturesId: form
   name: |
     `<form>`
   patterns:
@@ -12,6 +13,7 @@
     - "<form> [e]"
 
 - id: select_element
+  webFeaturesId: select
   name: |
     `<select>`
   patterns:
@@ -32,6 +34,7 @@
   parentId: form_input_issues
 
 - id: select_multiple_element
+  webFeaturesId: select
   name: |
     `<select multiple>`
   patterns:
@@ -40,6 +43,7 @@
     - html_functionality_features
 
 - id: input_type_date
+  webFeaturesId: input-date-time
   name: |
     `<input type="date">`
   descriptionIssues: >
@@ -58,6 +62,7 @@
 - id: input_type_time
   idAliases:
     - time_picker
+  webFeaturesId: input-date-time
   name: |
     `<input type="time">`
   patterns:
@@ -72,6 +77,7 @@
     - forms_pain_points
 
 - id: input_type_datetime_locale
+  webFeaturesId: input-date-time
   parentId: form_input_issues
   name: |
     `<input type="datetime-local">`
@@ -82,6 +88,7 @@
     - forms_pain_points
 
 - id: input_type_month
+  webFeaturesId: input-date-time-month
   name: |
     `<input type="month">`
   patterns:
@@ -90,6 +97,7 @@
     - input month
 
 - id: input_type_week
+  webFeaturesId: input-date-time-week
   name: |
     `<input type="week">`
 
@@ -111,6 +119,7 @@
       title: HTML Standard
 
 - id: input_type_color_colospace
+  webFeaturesId: input-color-alpha
   name: |
     `<input type="color" colorspace="display-p3">`
   description: |
@@ -124,6 +133,7 @@
       title: HTML Standard
 
 - id: input_type_color_alpha
+  webFeaturesId: input-color-alpha
   name: |
     `<input type="color" alpha>`
   description: |
@@ -137,24 +147,29 @@
       title: HTML Standard
 
 - id: input_type_color_list
+  webFeaturesId: datalist
   name: |
     `<input type="color" list>` for swatches
 
 - id: input_type_email
+  webFeaturesId: input-email-tel-url
   name: |
     `<input type="email">`
 
 - id: input_type_tel
+  webFeaturesId: input-email-tel-url
   name: |
     `<input type="tel">`
   tags:
     - forms_pain_points
 
 - id: input_type_url
+  webFeaturesId: input-email-tel-url
   name: |
     `<input type="url">`
 
 - id: input_type_range
+  webFeaturesId: input-range
   name: |
     `<input type="range">`
   tags:
@@ -180,18 +195,22 @@
     - forms_pain_points
 
 - id: input_type_range_list
+  webFeaturesId: datalist
   name: |
     `<input type="range" list>` for ticks
 
 - id: output_element
+  webFeaturesId: output
   name: |
     `<output>`
 
 - id: required_attribute
+  webFeaturesId: input
   name: |
     `required` attribute
 
 - id: pattern_attribute
+  webFeaturesId: input
   name: |
     `pattern` attribute
   descriptionIssues: |
@@ -204,26 +223,32 @@
     - forms_pain_points
 
 - id: input_set_custom_validity
+  webFeaturesId: constraint-validation
   name: |
     `input.setCustomValidity()`
 
 - id: input_report_validity
+  webFeaturesId: constraint-validation
   name: |
     `input.reportValidity()`
 
 - id: input_check_validity
+  webFeaturesId: constraint-validation
   name: |
     `input.checkValidity()`
 
 - id: invalid_event
+  webFeaturesId: input
   name: |
     `invalid` event
 
 - id: invalid_pseudo_class
+  webFeaturesId: form-validity-pseudos
   name: |
     `:invalid` CSS pseudo-class
 
 - id: valid_invalid_pseudo_class
+  webFeaturesId: form-validity-pseudos
   parentId: form_validation_issues
   name: |
     `:invalid`/`:valid` CSS pseudo-classes
@@ -268,6 +293,7 @@
       const offset = range.offset;
 
 - id: input_checkbox_switch
+  webFeaturesId: switch-control
   name: |
     Switch Control
   name2: |
@@ -284,6 +310,7 @@
       title: Switching It Up With HTML’s Latest Control — Smashing Magazine
 
 - id: input_element
+  webFeaturesId: input
   name: |
     `<input>`
   descriptionIssues: >
@@ -294,6 +321,7 @@
     - interactions_pain_points
 
 - id: color_picker
+  webFeaturesId: input-color
   name: |
     `<input type="color">`
   patterns:
@@ -317,6 +345,7 @@
     - forms_pain_points
 
 - id: select_element_multiselect
+  webFeaturesId: select
   name: |
     `<select multiple>`
   descriptionIssues: |
@@ -330,6 +359,7 @@
     - forms_pain_points
 
 - id: textarea_element
+  webFeaturesId: textarea
   name: |
     `<textarea>`
   descriptionIssues: |
@@ -369,6 +399,7 @@
     - html_missing_elements
 
 - id: input_type_checkbox
+  webFeaturesId: input-checkbox
   name: |
     `<input type="checkbox">`
   descriptionIssues: |
@@ -382,6 +413,7 @@
     - interactions_pain_points
 
 - id: input_type_radio
+  webFeaturesId: input-radio
   name: |
     `<input type="radio">`
   descriptionIssues: |
@@ -394,6 +426,7 @@
     - interactions_pain_points
 
 - id: fieldset_element
+  webFeaturesId: fieldset
   name: |
     `<fieldset>`
   descriptionIssues: >
@@ -410,6 +443,7 @@
 - id: input_type_number
   idAliases:
     - number_input
+  webFeaturesId: input-number
   name: |
     `<input type="number">`
   descriptionIssues: >
@@ -426,6 +460,7 @@
 - id: input_type_file
   idAliases:
     - file_input
+  webFeaturesId: input-file
   name: |
     `<input type="file">`
   description: >
@@ -440,6 +475,7 @@
     - forms_pain_points
 
 - id: content_editable_attribute
+  webFeaturesId: contenteditable
   name: >
     `contentEditable`
   mdn: en-US/docs/Web/HTML/Reference/Global_attributes/contenteditable

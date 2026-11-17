@@ -5,10 +5,12 @@
 #################################################
 
 - id: time_element
+  webFeaturesId: time
   name: |
     `<time>`
 
 - id: data_element
+  webFeaturesId: data
   name: |
     `<data>`
 
@@ -111,6 +113,7 @@
       document.getElementById("target").setHTMLUnsafe(value);
 
 - id: parse_html_unsafe
+  webFeaturesId: parse-html-unsafe
   name: "`parseHtmlUnsafe()`"
   description: |
     Used to parse a string of HTML, which may contain declarative shadow roots, in order to create a new Document instance.
@@ -167,6 +170,7 @@
 #     `prerender`
 
 - id: contenteditable_plaintext_only
+  webFeaturesId: contenteditable-plaintextonly
   name: |
     contenteditable="plaintext-only"
   parentId: contenteditable_attribute
@@ -181,6 +185,7 @@
     - language_pain_points
 
 - id: web_mcp
+  webFeaturesId: document-modelcontext
   name: WebMCP
   resources:
     - url: https://developer.chrome.com/blog/webmcp-epp
@@ -199,6 +204,7 @@
       title: A look at the geolocation HTML element and how it works
 
 - id: streams_api
+  webFeaturesId: streams
   name: Streams API
   description: ReadableStream, WritableStream, TransformStream, and streaming request or response bodies with fetch.
   parentId: apis_capabilities
@@ -207,6 +213,7 @@
     - testing_pain_points
 
 - id: compression_streams
+  webFeaturesId: compression-streams
   name: Compression Streams API
   description: Native gzip and deflate compression and decompression via CompressionStream and DecompressionStream.
   parentId: streams_api

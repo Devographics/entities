@@ -45,10 +45,7 @@
   description: Styling default browser elements (`<input/>` `<select/>`, etc.)
   descriptionIssues: Issues around styling and customizing browser-generated UI.
   instructions: >
-    If no way to achieve desired customization combine with `limitations`. If
-    pain point is caused due to inconsistent browser support of customization
-    capabilities, combine with `browser_support`. If customization is possible,
-    but too hard, combine with `developer_experience`.
+    If no way to achieve desired customization combine with `limitations`. If pain point is caused due to inconsistent browser support of customization capabilities, combine with `browser_support`. If customization is possible, but too hard, combine with `developer_experience`.
   parentId: styling_customization
 
 - id: error_handling

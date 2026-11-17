@@ -4,26 +4,31 @@
 #
 #################################################
 - id: element_classlist
+  webFeaturesId: dom
   name: "`element.classList`"
   # description: |
   #   Toggle classes individually. Replaced the older `element.className`
 
 - id: element_toggle_attribute
+  webFeaturesId: dom
   name: "`element.toggleAttribute(name, force)`"
   # description: |
   #   Add or remove an attribute.
 
 - id: element_getattributenames
+  webFeaturesId: dom
   name: "`element.getAttributeNames()`"
   # description: |
   #   Get an array of all element attribute names.
 
 - id: element_innerhtml
+  webFeaturesId: dom
   name: "`element.innerHTML`"
   # description: |
   #   `element.innerHTML = rawHTML`
 
 - id: element_outerhtml
+  webFeaturesId: dom
   name: "`element.outerHTML`"
   # description: |
   #   `element.outerHTML = rawHTML`
@@ -34,6 +39,7 @@
 #     `element.textContent = rawText`
 
 - id: element_insert_adjacent_html
+  webFeaturesId: dom
   name: "insertAdjacentHTML()"
   example:
     language: js
@@ -41,6 +47,7 @@
       `element.insertAdjacentHTML("beforebegin", rawHTML)`
 
 - id: domparser
+  webFeaturesId: domparser
   name: DOMParser API
   example:
     language: js
@@ -48,6 +55,7 @@
       `let doc = new DOMParser().parseFromString(rawHTML, "text/html")`
 
 - id: element_insert_adjacent_element
+  webFeaturesId: dom
   name: insertAdjacentElement()
   example:
     language: js
@@ -55,6 +63,7 @@
       `el1.insertAdjacentElement("afterend", el2)`
 
 - id: element_append
+  webFeaturesId: dom
   name: "`parent.append(...children)`"
   description: |
     Replaced the older `parent.appendChild(child)`
@@ -65,6 +74,7 @@
 #     `parent.appendChild(child)`
 
 - id: element_replace_with
+  webFeaturesId: dom
   name: "`el1.replaceWith(el2)`"
   description: |
     Replaced the older `parent.replaceChild(el2, el1)` method.
@@ -75,6 +85,7 @@
 #     `parent.replaceChild(newChild, oldChild)`
 
 - id: element_replace_children
+  webFeaturesId: dom
   name: replaceChildren()
   example:
     language: js
@@ -82,6 +93,7 @@
       `element.replaceChildren(...newChildren)`
 
 - id: document_create_document_fragment
+  webFeaturesId: dom
   name: Document fragments
   example:
     language: js

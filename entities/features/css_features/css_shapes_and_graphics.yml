@@ -62,6 +62,7 @@
       }
 
 - id: filter_effects
+  webFeaturesId: filter
   name: Filters & Effects
   description: >
     `blur()`, `brightness()`, `contrast()`…
@@ -75,6 +76,7 @@
       }
 
 - id: filter_effects_blur
+  webFeaturesId: filter
   name: "`blur()` filter"
   mdn: /en-US/docs/Web/CSS/filter-function/blur
   caniuse: css-filters
@@ -133,6 +135,7 @@
     Creating good-looking gradients: uneven/banded transitions, non-linear fades toward transparency, interpolation, and animating gradients.
 
 - id: repeating_linear_gradient
+  webFeaturesId: gradients
   parentId: css_gradients
   name: "`repeating-linear-gradient()`"
   mdn: /en-US/docs/Web/CSS/gradient/repeating-linear-gradient()
@@ -182,6 +185,7 @@
     - linear [e]
 
 - id: background_attachment
+  webFeaturesId: background-attachment
   name: >
     `background-attachment`
   mdn: en-US/docs/Web/CSS/background-attachment

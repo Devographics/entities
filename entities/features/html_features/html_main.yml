@@ -45,6 +45,7 @@
     - accordion
 
 - id: adaptive_streaming
+  webFeaturesId: media-source
   name: Adaptive streaming
   needsTranslation: true
   example:
@@ -83,6 +84,7 @@
     - interactions_pain_points
 
 - id: autocomplete_attribute
+  webFeaturesId: input
   name: |
     `autocomplete` attribute
   needsTranslation: false
@@ -100,6 +102,7 @@
     - html_missing_features
 
 - id: badging_api
+  webFeaturesId: badging
   name: Badging API
   needsTranslation: true
   description: Set a badge on the web application’s icon to notify about updated
@@ -169,6 +172,7 @@
     - features
 
 - id: client_hints
+  webFeaturesId: ua-client-hints
   name: HTTP client hints
   needsTranslation: true
   description: |-
@@ -251,6 +255,7 @@
     - features
 
 - id: cors
+  webFeaturesId: cors
   name: CORS
   needsTranslation: false
   description: Opt-in to allowing requests from different origins.
@@ -274,6 +279,7 @@
     - browser_apis_pain_points
 
 - id: credentialless_attribute
+  webFeaturesId: iframe-credentialless
   name: Credentialess iframes
   needsTranslation: true
   description: Load third-party resources in `<iframe>`s using a new, ephemeral context.
@@ -312,6 +318,7 @@
     - features
 
 - id: sandbox_attribute
+  webFeaturesId: iframe-sandbox
   name: "`sandbox` attribute on `<iframe>`"
   needsTranslation: true
   description: Applies restrictions to the content embedded in the `<iframe>`.
@@ -328,6 +335,7 @@
     - features
 
 - id: allow_attribute
+  webFeaturesId: permissions-policy
   name: "`allow` attribute on `<iframe>`"
   needsTranslation: true
   description: Restrict or allow certain APIs (e.g. fullscreen, geolocation, etc.) in an `<iframe>`.
@@ -344,6 +352,7 @@
     - features
 
 - id: custom_elements_defining
+  webFeaturesId: autonomous-custom-elements
   name: Defining Custom Elements
   needsTranslation: true
   description: Defining custom elements for use by others.
@@ -360,6 +369,7 @@
     - features
 
 - id: custom_elements_using
+  webFeaturesId: autonomous-custom-elements
   name: Using Custom Elements
   needsTranslation: true
   description: Using custom elements, that you or someone else defined.
@@ -434,6 +444,7 @@
     - language_pain_points
 
 - id: decoding_attribute
+  webFeaturesId: img
   name: "`decoding` attribute"
   needsTranslation: true
   description:
@@ -589,6 +600,7 @@
     - web_components_pain_points
 
 - id: exportparts_attribute
+  webFeaturesId: shadow-parts
   name: "`exportparts` attribute"
   needsTranslation: true
   example:
@@ -606,6 +618,7 @@
     - features
 
 - id: extended_builtins
+  webFeaturesId: customized-built-in-elements
   name: Extended built-ins
   needsTranslation: true
   description: Extend built-in elements with custom behavior.
@@ -631,6 +644,7 @@
     - custom, element [l]
 
 - id: fencedframe_element
+  webFeaturesId: fencedframe
   name: Fenced frames
   needsTranslation: false
   description: Α new element to embed documents on a page that prevents
@@ -686,6 +700,7 @@
     - features
 
 - id: focusgroup_attribute
+  webFeaturesId: focusgroup
   isExperimental: true # proposal/unsupported feature
   name: "`focusgroup` attribute"
   needsTranslation: true
@@ -716,6 +731,7 @@
     - focusgroup
 
 - id: form_request_submit
+  webFeaturesId: form
   name: "`form.requestSubmit()`"
   needsTranslation: false
   description: Programmatically submit a form in a way that mimics real form submission
@@ -724,6 +740,7 @@
     - features
 
 - id: form_validation
+  webFeaturesId: constraint-validation
   name: Form validation
   needsTranslation: true
   description: Set of HTML attributes and JS APIs to facilitate client-side form
@@ -761,6 +778,7 @@
     - language_pain_points
 
 - id: host_css
+  webFeaturesId: host
   name: Styling component host (`:host`, `:host()`, `:host-context()`)
   needsTranslation: true
   description: Style the custom element root from within Shadow DOM.
@@ -870,6 +888,7 @@
     - inert
 
 - id: input_pattern
+  webFeaturesId: input
   name: input `pattern` attribute
   needsTranslation: true
   example:
@@ -891,6 +910,7 @@
     - features
 
 - id: integrity_attribute
+  webFeaturesId: subresource-integrity
   name: "`integrity` attribute"
   needsTranslation: true
   description: A security feature to verify that fetched resources have not been
@@ -933,6 +953,8 @@
     - features
 
 - id: file_system_access
+  idAliases:
+    - filesystem_access
   webFeaturesId: file-system-access
   name: File System Access API
   parentId: filesystem_apis
@@ -1045,6 +1067,7 @@
     - system_capabilities_pain_points
 
 - id: menu_element
+  webFeaturesId: menu
   name: "`<menu>` element"
   needsTranslation: false
   description: Semantic wrapper for menus.
@@ -1136,6 +1159,7 @@
     - interactivity_pain_points
 
 - id: part_attribute
+  webFeaturesId: shadow-parts
   name: Exposing component parts (`part` attribute)
   needsTranslation: true
   description: Expose Shadow DOM elements to be stylable by component consumers.
@@ -1151,6 +1175,7 @@
     - features
 
 - id: part_selector
+  webFeaturesId: shadow-parts
   name: Styling component parts (`::part()`)
   needsTranslation: false
   description: A way to style shadow DOM elements that have opted in to being
@@ -1167,6 +1192,7 @@
     - features
 
 - id: audio_element
+  webFeaturesId: audio
   name: "`<audio>`"
   needsTranslation: false
   example:
@@ -1179,6 +1205,7 @@
     - features
 
 - id: video_element
+  webFeaturesId: video
   name: "`<video>`"
   descriptionIssues: >
     Issues related to including videos, including performance issues around
@@ -1196,6 +1223,7 @@
     - <video>
 
 - id: iframe_element
+  webFeaturesId: iframe
   name: "`<iframe>`"
   needsTranslation: false
   example:
@@ -1211,6 +1239,7 @@
     - iframe
 
 - id: object_element
+  webFeaturesId: object
   name: "`<object>`"
   needsTranslation: false
   example:
@@ -1304,6 +1333,7 @@
     - features
 
 - id: picture_element
+  webFeaturesId: picture
   name: "`<picture>`"
   needsTranslation: false
   # description: A responsive images method to control which image resource a user
@@ -1391,6 +1421,7 @@
     - interactivity_pain_points
 
 - id: portal_element
+  webFeaturesId: portal
   name: "`<portal>`"
   needsTranslation: false
   description:
@@ -1408,6 +1439,7 @@
     - features
 
 - id: pwa_manifest
+  webFeaturesId: manifest
   name: PWA manifest
   needsTranslation: true
   description: A separate file to define matadata about a web application.
@@ -1418,6 +1450,7 @@
     - features
 
 - id: referrerpolicy_attribute
+  webFeaturesId: referrer-policy
   name: "`referrerpolicy` attribute"
   needsTranslation: true
   description: Limit how much referrer information is included with requests.
@@ -1431,6 +1464,7 @@
     - features
 
 - id: nonce_attribute
+  webFeaturesId: csp
   name: "`nonce` attribute"
   needsTranslation: true
   description: A cryptographic nonce used to whitelist specific elements.
@@ -1496,6 +1530,7 @@
     - shapes_graphics_pain_points
 
 - id: rh_preconnect
+  webFeaturesId: link-rel-preconnect
   name: "Resource Hints: preconnect (`<link rel=preconnect>`)"
   needsTranslation: true
   description: Speed up future loads from a given origin by preemptively
@@ -1513,6 +1548,7 @@
     - features
 
 - id: rh_prefetch
+  webFeaturesId: link-rel-prefetch
   name: "Resource Hints: prefetch (`<link rel=prefetch>`)"
   needsTranslation: true
   description: Prefetch a resource so it can be loaded more quickly.
@@ -1529,6 +1565,7 @@
     - features
 
 - id: rh_preload
+  webFeaturesId: link-rel-preload
   name: "Resource Hints: preload (`<link rel=preload>`)"
   needsTranslation: true
   description: Start loading certain resources early in the page lifecycle.
@@ -1565,6 +1602,7 @@
     - features
 
 - id: sanitizer_api
+  webFeaturesId: sanitizer
   name: Sanitizer API
   needsTranslation: true
   description: |
@@ -1677,6 +1715,7 @@
   parentId: select_element
 
 - id: selectlist_element
+  webFeaturesId: customizable-select
   parentId: form_input_issues
   name: "`<selectlist>`"
   needsTranslation: false
@@ -1756,6 +1795,7 @@
     - features
 
 - id: slot_assignment
+  webFeaturesId: slot
   name: Explicit slot assignment (`slot="foo"`)
   needsTranslation: true
   description: Allows assigning light DOM elements to named slots.
@@ -1773,6 +1813,7 @@
     - features
 
 - id: slot_def
+  webFeaturesId: slot
   name: Defining slots (`<slot>` and `::slotted()`)
   needsTranslation: true
   description: Slots are placeholders inside web components that can be filled
@@ -1861,6 +1902,7 @@
     - features
 
 - id: text_fragments
+  webFeaturesId: scroll-to-text-fragment
   name: URLs to Text Fragments
   needsTranslation: true
   description: Link to specific parts of the page, whether they have ids or not
@@ -1879,6 +1921,7 @@
     - features
 
 - id: track_element
+  webFeaturesId: text-tracks
   name: "`<track>` element"
   needsTranslation: true
   description: Provides subtitles or closed caption tracks for multimedia content.
@@ -1960,6 +2003,7 @@
     - features
 
 - id: launch_handler_api
+  webFeaturesId: app-launch-handler
   name: Launch Handler API
   needsTranslation: true
   description: Allows PWAs to control how they are launched, e.g. in a new window or tab.
@@ -2076,6 +2120,7 @@
     - interactivity_pain_points
 
 - id: element_before
+  webFeaturesId: dom
   name: |
     `element.before()`
   mdn: en-US/docs/Web/API/Element/before
@@ -2087,6 +2132,7 @@
       referenceElement.before(newElement);
 
 - id: cookie_store_api
+  webFeaturesId: cookie-store
   name: |
     Cookie Store API
   descriptionIssues: >
@@ -2095,6 +2141,7 @@
   parentId: storage
 
 - id: web_authn
+  webFeaturesId: webauthn
   name: |
     Web Authentication API
   description: >
@@ -2103,6 +2150,7 @@
   parentId: security_privacy
 
 - id: virtual_keyboard_api
+  webFeaturesId: virtual-keyboard
   name: |
     Virtual Keyboard API
   parentId: apis_capabilities
@@ -2110,11 +2158,13 @@
     - layout_pain_points
 
 - id: ink_api
+  webFeaturesId: ink
   name: |
     Ink API
   parentId: apis_capabilities
 
 - id: pwa_background_sync
+  webFeaturesId: background-sync
   name: |
     PWA Background Sync
   descriptionIssues: >
@@ -2123,11 +2173,13 @@
   parentId: pwa_issues
 
 - id: translator_api
+  webFeaturesId: translator
   name: |
     Native Translation APIs
   parentId: apis_capabilities
 
 - id: speech_synthesis_api
+  webFeaturesId: speech-synthesis
   name: |
     Speech Synthesis API
   descriptionIssues: >
@@ -2138,6 +2190,7 @@
     - system_capabilities_pain_points
 
 - id: summarizer_api
+  webFeaturesId: summarizer
   name: |
     Summarizer API
   parentId: apis_capabilities
@@ -2151,6 +2204,7 @@
     - interactivity_pain_points
 
 - id: picture_in_picture_api
+  webFeaturesId: picture-in-picture
   name: |
     Picture-in-Picture API
   descriptionIssues: >
@@ -2191,6 +2245,7 @@
     - system_capabilities_pain_points
 
 - id: web_midi_api
+  webFeaturesId: web-midi
   name: |
     Web MIDI API
   descriptionIssues: >
@@ -2206,6 +2261,7 @@
   parentId: apis_capabilities
 
 - id: contacts_api
+  webFeaturesId: contact-picker
   name: |
     Contacts API
   descriptionIssues: |
@@ -2213,16 +2269,19 @@
   parentId: apis_capabilities
 
 - id: webhid_api
+  webFeaturesId: webhid
   name: |
     WebHID API
   parentId: apis_capabilities
 
 - id: accelerometer_api
+  webFeaturesId: accelerometer
   name: |
     Accelerometer
   parentId: device_orientation_events_api
 
 - id: device_orientation_events_api
+  webFeaturesId: device-orientation-events
   name: |
     Device Orientation Events API
   descriptionIssues: >
@@ -2231,11 +2290,13 @@
   parentId: apis_capabilities
 
 - id: gyroscope
+  webFeaturesId: gyroscope
   name: |
     Gyroscope API
   parentId: device_orientation_events_api
 
 - id: battery_status_api
+  webFeaturesId: battery
   name: |
     Battery Status API
   descriptionIssues: >
@@ -2244,6 +2305,7 @@
   parentId: apis_capabilities
 
 - id: close_watcher_api
+  webFeaturesId: closewatcher
   name: |
     Close Watcher API
   descriptionIssues: >
@@ -2263,6 +2325,7 @@
     - layout_pain_points
 
 - id: web_crypto_api
+  webFeaturesId: web-cryptography
   name: Web Crypto API
   description: The Web Crypto API (crypto.subtle), including key handling, hashing, and its ergonomics.
   parentId: security_privacy
@@ -2270,11 +2333,13 @@
     - language_pain_points
 
 - id: web_locks_api
+  webFeaturesId: web-locks
   name: Web Locks API
   description: The Web Locks API for coordinating access to resources across tabs and workers.
   parentId: apis_capabilities
 
 - id: storage_access_api
+  webFeaturesId: storage-access
   name: Storage Access API
   description: The Storage Access API for requesting access to unpartitioned cookies and storage in third-party contexts.
   parentId: security_privacy

@@ -25,6 +25,7 @@
       title: Wide Gamut 2D Graphics using HTML Canvas | WebKit
 
 - id: canvas_drawelement
+  webFeaturesId: canvas-html
   isExperimental: true # proposal/unsupported feature
   name: |
     `ctx.drawElementImage()` (HTML in canvas)

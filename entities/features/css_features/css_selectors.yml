@@ -3,6 +3,7 @@
 #################################################
 
 - id: marker
+  webFeaturesId: marker
   name: "`::marker`"
   mdn: /en-US/docs/Web/CSS/::marker
   caniuse: css-marker-pseudo
@@ -60,6 +61,7 @@
     - where
 
 - id: lang_selector
+  webFeaturesId: lang
   name: "`:lang()`"
   mdn: /en-US/docs/Web/CSS/:lang
   caniuse: css-lang

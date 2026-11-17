@@ -42,6 +42,7 @@
   mdn: /en-US/docs/Web/CSS/contain
 
 - id: will_change
+  webFeaturesId: will-change
   name: "`will-change`"
   mdn: /en-US/docs/Web/CSS/will-change
   caniuse: will-change
@@ -62,6 +63,7 @@
     - html_missing_features
 
 - id: scroll_margin_scroll_padding
+  webFeaturesId: scroll-snap
   name: "`scroll-padding`"
   mdn: /en-US/docs/Web/CSS/scroll-padding
   caniuse: mdn-css_properties_scroll-padding
@@ -237,6 +239,7 @@
     - css_missing_features
 
 - id: env_function
+  webFeaturesId: safe-area-inset
   name: "`env()` Function"
   mdn:
   caniuse:
@@ -266,6 +269,7 @@
     - css_other
 
 - id: shadow_dom_part
+  webFeaturesId: shadow-parts
   name: Shadow DOM `::part()`
   mdn: /en-US/docs/Web/CSS/::part
   caniuse: mdn-api_element_part
@@ -281,6 +285,7 @@
     - css_other
 
 - id: shadow_dom_host
+  webFeaturesId: host
   name: Shadow DOM `:host()`
   descriptionIssues: >
     Issues related to the shadow root host or selectors that target it
@@ -300,6 +305,7 @@
     - css_other
 
 - id: shadow_dom_slotted
+  webFeaturesId: slot
   name: Shadow DOM `::slotted()`
   mdn: /en-US/docs/Web/CSS/::slotted
   caniuse: mdn-css_selectors_slotted
@@ -329,6 +335,7 @@
       }
 
 - id: image_function
+  webFeaturesId: image-function
   name: "`image()`"
   mdn: /en-US/docs/Web/CSS/image/image
   caniuse: mdn-css_types_image_image
@@ -340,6 +347,7 @@
       }
 
 - id: attr_function
+  webFeaturesId: attr
   name: "`attr()`"
   descriptionIssues: >
     Pain points related to the limitations of the CSS `attr()` function,
@@ -373,6 +381,7 @@
       url: https://ishadeed.com/article/modern-attr/
 
 - id: individual_transform_properties
+  webFeaturesId: individual-transforms
   name: Individual Transform Properties
   # mdn:
   # caniuse:

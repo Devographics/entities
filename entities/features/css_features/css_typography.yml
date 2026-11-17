@@ -43,6 +43,7 @@
     - css_typography
 
 - id: font_variant
+  webFeaturesId: font-variant
   name: "`font-variant`"
   mdn: /en-US/docs/Web/CSS/font-variant
   caniuse: font-variant-alternates
@@ -67,6 +68,7 @@
     - css_typography
 
 - id: font_variant_numeric
+  webFeaturesId: font-variant-numeric
   name: "`font-variant-numeric`"
   mdn: /en-US/docs/Web/CSS/font-variant-numeric
   caniuse: font-variant-numeric
@@ -139,6 +141,7 @@
     - text-box
 
 - id: direction
+  webFeaturesId: layout-direction-override
   name: "`direction`"
   mdn: /en-US/docs/Web/CSS/direction
   caniuse: mdn-css_properties_direction
@@ -147,6 +150,7 @@
     - css_typography
 
 - id: text_decoration_style
+  webFeaturesId: text-decoration
   name: "`text-decoration-style`"
   mdn: /en-US/docs/Web/CSS/text-decoration-style
   caniuse: text-decoration
@@ -155,6 +159,7 @@
     - css_typography
 
 - id: font_palette
+  webFeaturesId: font-palette
   name: "`font-palette`"
   caniuse: css-font-palette
   w3c: /TR/css-fonts-4/#propdef-font-palette

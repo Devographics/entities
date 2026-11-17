@@ -7,18 +7,22 @@
 # APIs
 
 - id: destructuring
+  webFeaturesId: destructuring
   name: Destructuring
   mdn: /en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
 
 - id: spread_operator
+  webFeaturesId: spread
   name: Spread Operator
   mdn: /en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax
 
 - id: arrow_functions
+  webFeaturesId: functions
   name: Arrow Functions
   mdn: /en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
 
 - id: proxies
+  webFeaturesId: proxy-reflect
   name: Proxies
   mdn: /en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy
 
@@ -33,22 +37,27 @@
     - build_tools_pain_points
 
 - id: maps
+  webFeaturesId: map
   name: Maps
   mdn: /en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
 
 - id: sets
+  webFeaturesId: set
   name: Sets
   mdn: /en-US/docs/Web/JavaScript/Reference/Global_Objects/Set
 
 - id: typed_arrays
+  webFeaturesId: typed-arrays
   name: Typed Arrays
   mdn: /en-US/docs/Web/JavaScript/Typed_arrays
 
 - id: array_prototype_flat
+  webFeaturesId: array-flat
   name: array.flat()
   mdn: /en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat
 
 - id: fetch
+  webFeaturesId: fetch
   name: Fetch
   mdn: /en-US/docs/Web/API/Fetch_API/Using_Fetch
   tags:
@@ -57,20 +66,24 @@
     - testing_pain_points
 
 - id: i18n
+  webFeaturesId: intl
   name: i18n
   mdn: /en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl
 
 - id: local_storage
+  webFeaturesId: localstorage
   name: Local Storage
   mdn: /en-US/docs/Web/API/Window/localStorage
   tags:
     - browser_apis_pain_points
 
 - id: session_storage
+  webFeaturesId: localstorage
   name: Session Storage
   mdn: /en-US/docs/Web/API/Window/sessionStorage
 
 - id: document_cookie
+  webFeaturesId: cookies
   name: |
     `document.cookie`
   mdn: /en-US/docs/Web/API/Document/cookie
@@ -78,6 +91,7 @@
     - testing_pain_points
 
 - id: indexed_db
+  webFeaturesId: indexeddb
   name: IndexedDB
   mdn: /en-US/docs/Web/API/IndexedDB_API
   descriptionIssues: |
@@ -92,6 +106,7 @@
     - mobile_web_apps_pain_points
 
 - id: cache_storage
+  webFeaturesId: service-workers
   name: Cache Storage
   example:
     language: js
@@ -105,6 +120,7 @@
   mdn: /en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API
 
 - id: web_audio_api
+  webFeaturesId: web-audio
   name: Web Audio API
   mdn: /en-US/docs/Web/API/Web_Audio_API
   descriptionIssues: >
@@ -153,6 +169,7 @@
   mdn: /en-US/docs/Web/API/Web_Speech_API
 
 - id: webvr
+  webFeaturesId: webvr
   name: WebVR
   mdn: /en-US/docs/Web/API/WebVR_API
 
@@ -182,6 +199,7 @@
   caniuse: geolocation
 
 - id: web_share
+  webFeaturesId: share
   name: Web Share API
   mdn: /en-US/docs/Web/API/Web_Share_API
   caniuse: web-share
@@ -269,6 +287,7 @@
     - js_missing_features
 
 - id: private_fields
+  webFeaturesId: class-syntax
   description: >
     Properties that cannot be legally referenced outside of the class.
   name: Private Properties
@@ -281,6 +300,7 @@
       }
 
 - id: dynamic_import
+  webFeaturesId: js-modules
   description: >
     Load a module asynchronously and dynamically.
   name: Dynamic Import
@@ -294,10 +314,12 @@
     - build_tools_pain_points
 
 - id: big_int
+  webFeaturesId: bigint
   name: "`BigInt`"
   mdn: /en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt
 
 - id: intl_api
+  webFeaturesId: intl
   name: "`Intl`"
   mdn: /en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl
   descriptionIssues: >
@@ -311,6 +333,7 @@
     - content_pain_points
 
 - id: custom_elements
+  webFeaturesId: autonomous-custom-elements
   name: Custom Elements
   descriptionIssues: >
     Issues related to defining and using custom elements, including syntax
@@ -326,6 +349,7 @@
 #   mdn: /en-US/docs/Web/Web_Components
 
 - id: numeric_separators
+  webFeaturesId: numeric-separators
   name: Numeric Separators
   mdn: /en-US/docs/Web/JavaScript/Reference/Lexical_grammar
   caniuse: mdn-javascript_grammar_numeric_separators
@@ -378,6 +402,7 @@
       }
 
 - id: object_hasown
+  webFeaturesId: object-hasown
   name: "`Object.hasOwn()`"
   example:
     language: js
@@ -390,6 +415,7 @@
   mdn: /en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwn
 
 - id: regexp_match_indices
+  webFeaturesId: regexp
   name: Regexp Match Indices
   description: >
     Store the start and end positions of each matched capture group.
@@ -507,6 +533,7 @@
     - top_js_pain_points
 
 - id: js_get_or_insert
+  webFeaturesId: getorinsert
   name: |
     `map.getOrInsert()`
   description: Checking if a key is present, and then inserting or updating depending upon the result, in a single call.
@@ -521,6 +548,7 @@
       prefs.getOrInsert("useDarkmode", true); // default to true
 
 - id: error_is_error
+  webFeaturesId: is-error
   name: |
     `Error.isError()`
   resources:
@@ -648,6 +676,7 @@
     - system_capabilities_pain_points
 
 - id: web_serial_api
+  webFeaturesId: serial
   name: Web Serial API
   parentId: apis_capabilities
   mdn: en-US/docs/Web/API/Web_Serial_API
@@ -679,12 +708,14 @@
     - system_capabilities_pain_points
 
 - id: eye_dropper_api
+  webFeaturesId: eyedropper
   name: EyeDropper API
   mdn: en-US/docs/Web/API/EyeDropper_API
   patterns:
     - eye( )?dropper
 
 - id: background_sync_api
+  webFeaturesId: background-sync
   name: Background Synchronization API
   mdn: en-US/docs/Web/API/Background_Synchronization_API
   patterns:
@@ -692,15 +723,18 @@
     - background synchronization
 
 - id: before_install_prompt_event
+  webFeaturesId: beforeinstallprompt
   name: BeforeInstallPromptEvent
   mdn: en-US/docs/Web/API/BeforeInstallPromptEvent
 
 - id: shared_worker
+  webFeaturesId: shared-workers
   name: |
     `SharedWorker`
   mdn: en-US/docs/Web/API/SharedWorker
 
 - id: js_explicit_resource_management
+  webFeaturesId: explicit-resource-management
   name: Explicit Resource Management
   description: Allocation of a resource and the ability to explicitly release critical resources.
   resources:
@@ -723,6 +757,7 @@
       title: RegExp Escaping Proposal
 
 - id: js_deferring_module_evaluation
+  webFeaturesId: import-defer
   name: Deferring Module Evaluation
   description: Modules that would not be executed when loaded, but would be fully loaded to the point of being execution-ready.
   resources:
@@ -730,6 +765,7 @@
       title: Deferring Module Evaluation Proposal
 
 - id: js_joint_iteration
+  webFeaturesId: iterator-zip-zipkeyed
   name: Joint Iteration
   description: Synchronise the advancement of multiple iterators.
   resources:
@@ -737,6 +773,7 @@
       title: Joint Iteration Proposal
 
 - id: js_iterator_sequencing
+  webFeaturesId: iterator-concat
   name: Iterator Sequencing
   description: Create iterators by sequencing existing iterators.
   resources:
@@ -796,6 +833,7 @@
   parentId: event_management
 
 - id: js_json_parse_source_access
+  webFeaturesId: json-raw
   name: JSON.parse source text access
   description: Grant reviver functions access to the input source text.
   resources:
@@ -903,6 +941,7 @@
     - meta_frameworks_pain_points
 
 - id: import_maps
+  webFeaturesId: import-maps
   name: Import Maps
   description: Import maps for controlling how bare module specifiers resolve in the browser.
   parentId: loading_issues
@@ -914,11 +953,13 @@
     - build_tools_pain_points
 
 - id: json_modules
+  webFeaturesId: json-modules
   name: JSON Modules
   description: Importing JSON files as ES modules with import attributes.
   parentId: loading_issues
 
 - id: server_sent_events
+  webFeaturesId: server-sent-events
   name: Server-Sent Events
   description: The EventSource / Server-Sent Events API for receiving server-pushed events over HTTP.
   parentId: apis_capabilities

@@ -187,4 +187,5 @@
       }
 
 - id: rgb_color
+  webFeaturesId: rgb
   name: "RGB colors (hex, `rgb()` and `rgba()`, HSL etc)"

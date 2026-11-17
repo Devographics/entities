@@ -1,4 +1,5 @@
 - id: array_at
+  webFeaturesId: array-at
   name: "`array.at()`"
   mdn: /en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/at
   caniuse: mdn-javascript_builtins_array_at

@@ -27,33 +27,40 @@
 
 # see also part_selector. duplicate?
 - id: part_pseudo
+  webFeaturesId: shadow-parts
   name: |
     CSS `::part()` pseudo-element
 
 - id: host_pseudos
+  webFeaturesId: host
   name: Shadow host CSS pseudo-classes
   description: |
     `:host` , `:host()` , `:host-context()`
 
 - id: slotted_pseudo_element
+  webFeaturesId: slot
   name: |
     `::slotted()` CSS pseudo-element
 
 - id: custom_elements_get
+  webFeaturesId: autonomous-custom-elements
   name: |
     `customElements.get()`
 
 - id: custom_elements_when_defined
+  webFeaturesId: autonomous-custom-elements
   name: |
     `customElements.whenDefined()`
   tags:
     - language_pain_points
 
 - id: custom_elements_get_name
+  webFeaturesId: autonomous-custom-elements
   name: |
     `customElements.getName()`
 
 - id: is_attribute
+  webFeaturesId: customized-built-in-elements
   name: |
     Customized built-in elements
   description: |
@@ -89,6 +96,7 @@
     - web_components_pain_points
 
 - id: reference_target_api
+  webFeaturesId: referencetarget
   isExperimental: true # proposal/unsupported feature
   name: Reference Target API
   description: |

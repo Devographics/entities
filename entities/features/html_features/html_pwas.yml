@@ -5,12 +5,14 @@
 #################################################
 
 - id: app_manifest
+  webFeaturesId: manifest
   name: |
     App manifest
   description: |
     `<link rel="manifest">`
 
 - id: service_workers
+  webFeaturesId: service-workers
   name: |
     Service Workers
   description: |
@@ -28,34 +30,41 @@
     - top_js_pain_points
 
 - id: notifications_api
+  webFeaturesId: notifications
   name: |
     Notifications API
   description: |
     `new Notification()`
 
 - id: caching_api
+  webFeaturesId: service-workers
   name: |
     Caching API
   description: |
     `caches.open()` etc.
 
 - id: app_manifest_name
+  webFeaturesId: manifest
   name: |
     `name`
 
 - id: app_manifest_icons
+  webFeaturesId: manifest
   name: |
     `icons`
 
 - id: app_manifest_shortcuts
+  webFeaturesId: app-shortcuts
   name: |
     `shortcuts`
 
 - id: app_manifest_file_handlers
+  webFeaturesId: app-file-handlers
   name: |
     `file_handlers`
 
 - id: app_manifest_protocol_handlers
+  webFeaturesId: app-protocol-handlers
   name: |
     `protocol_handlers`
 
@@ -87,6 +96,7 @@
       title: How to receive shared files
 
 - id: app_manifest_launch_handler
+  webFeaturesId: app-launch-handler
   name: |
     `launch_handler`
 
@@ -123,6 +133,7 @@
     - system_capabilities_pain_points
 
 - id: webgpu
+  webFeaturesId: webgpu
   name: WebGPU
   description: |
     A JavaScript API that provides low-level access to the GPU for high-performance graphics and parallel computation in the browser.
@@ -147,9 +158,11 @@
     - language_pain_points
 
 - id: avif
+  webFeaturesId: avif
   name: AVIF
 
 - id: progress_element
+  webFeaturesId: progress
   name: "`<progress>`"
   descriptionIssues: |
     Pain points related to the `<progress>` element.
@@ -173,11 +186,13 @@
     - html_interoperability_features
 
 - id: webp_format
+  webFeaturesId: webp
   name: WebP
   patterns:
     - webp
 
 - id: drag_and_drop_api
+  webFeaturesId: draganddrop
   name: Drag and Drop API
   mdn: en-US/docs/Web/API/HTML_Drag_and_Drop_API
   patterns:
@@ -188,6 +203,7 @@
     - interactions_pain_points
 
 - id: history_api
+  webFeaturesId: history
   name: History API
   mdn: en-US/docs/Web/API/History_API
   patterns:
@@ -196,6 +212,7 @@
     - interactivity_pain_points
 
 - id: intersection_observer_api
+  webFeaturesId: intersection-observer
   name: Intersection Observer API
   mdn: https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
   patterns:
@@ -205,6 +222,7 @@
     - interactions_pain_points
 
 - id: push_api
+  webFeaturesId: push
   name: Push API
   mdn: https://developer.mozilla.org/en-US/docs/Web/API/Push_API
   patterns:
