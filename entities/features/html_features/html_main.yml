@@ -714,8 +714,8 @@
       	<!-- child elements -->
       </div>
   resources:
-    - url: https://open-ui.org/components/focusgroup.explainer/
-      title: focusgroup (Explainer) | Open UI
+    - url: https://open-ui.org/components/focusgroup-v2.explainer/
+      title: focusgroup (Explainer)
     - title: focusgroup for HTML and CSS
       url: https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/Focusgroup/explainer.md?rgh-link-date=2022-02-20T23%3A49%3A02Z
     - url: https://chromestatus.com/feature/5637601087193088
