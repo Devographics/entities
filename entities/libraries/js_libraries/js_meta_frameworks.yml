@@ -119,6 +119,7 @@
 - id: tanstack_start
   name: TanStack Start
   homepageUrl: https://tanstack.com/start/latest
+  github: tanstack/router
 
 - id: inertia
   alias: inertiajs

@@ -624,7 +624,7 @@
 
 - id: web_platform_tests
   name: web-platform-tests dashboard
-  hompageUrl: https://wpt.fyi/
+  homepageUrl: https://wpt.fyi/
   patterns:
     - wpt
 
