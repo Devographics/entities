@@ -74,6 +74,10 @@
   patterns:
     - enum
 
+- id: feature_sum_types
+  name: Sum types
+  description: Native sum types / algebraic data types (tagged unions).
+
 - id: import_bytes
   name: Import Bytes
   homepageUrl: https://github.com/tc39/proposal-import-bytes

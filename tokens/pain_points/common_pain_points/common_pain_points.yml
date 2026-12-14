@@ -291,6 +291,10 @@
     - opinionated
     - rigid
 
+- id: lack_of_opinionation
+  name: Not opinionated enough
+  description: Frameworks that give too little structure or guidance, leaving every team to invent its own conventions.
+
 - id: stability
   name: Lack of stability
   patterns:
@@ -755,6 +759,11 @@
     - mobile_web_apps_pain_points
     - mobile_desktop_pain_points
     - accessibility_pain_poins
+
+- id: test_isolation
+  name: Test Isolation
+  description: Shared or leaking state between tests, and difficulty running code or components in true isolation.
+  parentId: testing_issues
 
 - id: debugging_issues
   name: |

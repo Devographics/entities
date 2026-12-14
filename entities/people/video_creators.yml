@@ -1176,3 +1176,105 @@
   youtubeUrl: https://www.youtube.com/channel/UC2mPtIOYm1XihpmfrJKXjMw
   tags:
     - podcasts
+
+- id: arjay_mccandless
+  name: Arjay McCandless
+
+- id: the_coding_gopher
+  name: The Coding Gopher
+
+- id: firefox_for_web_developers
+  name: Firefox for Web Developers
+
+- id: ibm_technology
+  name: IBM Technology
+
+- id: dillon_mulroy
+  name: Dillon Mulroy
+
+- id: brett_codes
+  name: Brett Codes
+
+- id: indently
+  name: Indently
+
+- id: codecon
+  name: Codecon
+
+- id: orcdev
+  name: OrcDev
+
+- id: a_life_engineered
+  name: A Life Engineered
+
+- id: extreme_code
+  name: ExtremeCode
+
+- id: demi_murych
+  name: Demi Murych
+
+- id: serhii_babich
+  name: "Сергій Бабіч"
+
+- id: rython_dev
+  name: RythonDev
+
+- id: ale_thomas
+  name: Ale Thomas
+
+- id: adriano_enache
+  name: Adriano Enache
+
+- id: ginger_bill
+  name: gingerBill
+
+- id: ai_engineer
+  name: AI Engineer
+
+- id: brodie_robertson
+  name: Brodie Robertson
+
+- id: diinki
+  name: Diinki
+
+- id: veronica_explains
+  name: Veronica Explains
+
+- id: nathan_baggs
+  name: Nathan Baggs
+
+- id: low_code
+  name: LowCode
+
+- id: valigo
+  name: Valigo
+
+- id: vlad_galitskiy
+  name: Vlad Galitskiy
+
+- id: hayyoth
+  name: Hayyoth
+
+- id: learn_web_code
+  name: LearnWebCode
+
+- id: indie_dev_dan
+  name: IndyDevDan
+
+- id: jaymin_west
+  name: Jaymin West
+
+- id: diegoveloper
+  name: diegoveloper
+
+- id: pat_simmons
+  name: Pat Simmons
+
+- id: tom_delalande
+  name: Tom Delalande
+
+- id: mo_bitar
+  name: Mo Bitar
+
+- id: the_morpheus_tutorials
+  name: The Morpheus Tutorials

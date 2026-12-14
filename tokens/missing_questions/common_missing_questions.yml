@@ -283,6 +283,11 @@
   name: Demographics
   description: "Questions about who respondents are."
 
+- id: disability_questions
+  name: Disability & Neurodiversity
+  description: "Questions about disabilities, accessibility needs, and neurodivergence."
+  parentId: demographics
+
 - id: lgbtq_identity
   name: LGBTQ+ Identity
   description: "LGBTQ+ / gender identity questions."

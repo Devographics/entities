@@ -21,3 +21,7 @@
 - id: input_validation
   name: Input Validation
   description: Validating and parsing request and response data, and the lack of a standard built-in way to do it, forcing third-party schema libraries.
+
+- id: openapi_support
+  name: OpenAPI Support
+  description: Generating, maintaining, or integrating OpenAPI / Swagger specs with backend frameworks, and specs drifting from the actual API.

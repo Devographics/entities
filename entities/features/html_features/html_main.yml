@@ -139,6 +139,7 @@
   caniuse: mdn-html_elements_link_blocking
   tags:
     - features
+    - language_pain_points
 
 - id: borderless_mode
   name: Borderless mode

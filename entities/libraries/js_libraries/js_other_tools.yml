@@ -626,7 +626,7 @@
   homepageUrl: https://github.com/nodenv/nodenv
 
 - id: oxlint
-  name: oxlint
+  name: Oxlint
   homepageUrl: https://oxc.rs/docs/guide/usage/linter
   patterns:
     - oxclint

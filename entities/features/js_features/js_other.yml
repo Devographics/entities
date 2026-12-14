@@ -104,6 +104,7 @@
     - html_missing_features
     - mobile_desktop_pain_points
     - mobile_web_apps_pain_points
+    - testing_pain_points
 
 - id: cache_storage
   webFeaturesId: service-workers
@@ -153,6 +154,8 @@
   name: WebRTC
   parentId: apis_capabilities
   mdn: /en-US/docs/Web/API/WebRTC_API
+  tags:
+    - testing_pain_points
 
 - id: websocket
   webFeaturesId: websockets
@@ -163,6 +166,7 @@
   tags:
     - meta_frameworks_pain_points
     - testing_pain_points
+    - back_end_frameworks_pain_points
 
 - id: web_speech
   name: Web Speech API
@@ -228,6 +232,7 @@
     - html_interoperability_features
     - browser_apis_pain_points
     - mobile_desktop_pain_points
+    - build_tools_pain_points
   patterns:
     - pwa
 
@@ -241,6 +246,7 @@
   mdn: /en-US/docs/WebAssembly
   tags:
     - top_js_pain_points
+    - build_tools_pain_points
 
 - id: client_side_rendering
   name: Client-side rendering

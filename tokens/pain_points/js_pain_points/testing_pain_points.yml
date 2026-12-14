@@ -36,6 +36,11 @@
 - id: front_end
   name: Frontend testing
 
+- id: component_testing
+  name: Component Testing
+  description: Difficulty rendering, querying, and testing UI components realistically.
+  parentId: front_end
+
 - id: visual_regression_testing
   name: Visual Regression Testing
   description: Screenshot comparison and visual diff testing, including cost, flaky diffs from environment differences, and tool quality.
@@ -78,6 +83,11 @@
 - id: test_environments
   name: Test Environments
   description: Pain points with emulated DOM environments such as jsdom or happy-dom, and tests running in a different environment (Node vs browser) than production.
+
+- id: dom_simulation_issues
+  name: DOM Simulation (jsdom, happy-dom)
+  description: Simulated DOM environments such as jsdom or happy-dom missing browser APIs or behaving differently from real browsers.
+  parentId: test_environments
 
 - id: lack_of_bun_support
   name: Lack of Bun support

@@ -18,7 +18,6 @@
   #   interfaces.
   descriptionIssues: |
     Issues around React, and compatibility with React.
-  parentId: framework_issues
 
 # TODO: get rid of duplicate
 # - id: vue

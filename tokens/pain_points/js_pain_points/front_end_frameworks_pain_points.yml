@@ -100,6 +100,41 @@
   patterns:
     - vercel, react [l]
 
+- id: react_complexity
+  parentId: react
+  name: Complexity
+  description: React being too complex, hard to understand, or hard to master.
+
+- id: react_rerendering
+  parentId: react
+  name: Re-rendering & performance
+  description: Unnecessary re-renders, manual memoization, and React performance problems.
+
+- id: react_hooks
+  parentId: react
+  name: Hooks
+  description: Problems with React hooks in general, including useEffect, useState, and dependency arrays.
+
+- id: react_server_direction
+  parentId: react
+  name: Server-first direction
+  description: React's shift toward the server (Server Components, Server Actions, SSR), its coupling to Next.js and Vercel, and neglect of client-side React.
+
+- id: react_churn
+  parentId: react
+  name: Churn
+  description: React changing its core concepts and APIs too often, and the cost of migrating between versions.
+
+- id: react_bloat
+  parentId: react
+  name: Bloat
+  description: React's runtime being too heavy, and the overhead of the virtual DOM.
+
+- id: react_missing_built_ins
+  parentId: react
+  name: Missing built-ins
+  description: React not providing built-in solutions (state management, data fetching) or enough structure, leaving too many decisions to developers.
+
 # vue issues
 
 - id: vue_migration_issues

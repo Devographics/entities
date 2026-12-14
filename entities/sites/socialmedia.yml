@@ -69,6 +69,7 @@
     - t.co
     - x
     - post_survey_share_twitter
+    - post_survey_share_x
 
 - id: instagram
   name: Instagram

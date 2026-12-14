@@ -8,3 +8,5 @@
 
 - id: module_federation
   name: Module Federation
+  tags:
+    - build_tools_pain_points

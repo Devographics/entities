@@ -148,7 +148,7 @@
 #    Project Management
 # ------------------------------------------------------------------- #
 
-- id: project_management
+- id: ai_project_management
   name: Project management
   description: >-
     Using AI to plan projects, break down tasks, estimate work, or organize

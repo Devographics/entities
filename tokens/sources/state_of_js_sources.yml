@@ -50,6 +50,8 @@
     - emailannouncement
     - post_survey_share_chat
     - postsurveysharechat
+    - js2026_announcement
+    - js2026_reminder
   tags:
     - sources_state_of_js
 
@@ -69,6 +71,11 @@
   patterns:
     - devto_devs2025_announcement
     - devs2025_banner
+
+- id: state_of_html_survey
+  patterns:
+    - html2026_announcement
+    - html2026_results_announcement
 
 - id: angular
   patterns:

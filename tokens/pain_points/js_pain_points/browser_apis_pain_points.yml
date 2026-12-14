@@ -10,8 +10,10 @@
     - front_end_frameworks_pain_points
 
 - id: permissions
+  name: Permissions
 
 - id: polyfills
+  name: Polyfills
 
 - id: cookies
   name: Cookies

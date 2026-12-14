@@ -47,6 +47,7 @@
 - id: bun
   name: Bun
   homepageUrl: https://bun.sh/
+  github: oven-sh/bun
   tags:
     - runtimes
     - libraries
