@@ -689,3 +689,13 @@
 - id: chalk
   name: Chalk
   homepageUrl: https://github.com/chalk/chalk
+
+- id: fallow
+  name: Fallow
+  npm: fallow
+  github: fallow-rs/fallow
+  description: Catch dead code, duplication, complexity hotspots, architecture violations, and weak tests in TypeScript and JavaScript codebases.
+  homepageUrl: https://fallow.tools/
+  patterns:
+    - fallow\.tools
+    - fallow-rs
