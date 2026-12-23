@@ -269,3 +269,13 @@
 - id: ripple
   name: Ripple
   homepageUrl: https://www.ripplejs.com/
+
+- id: neomjs
+  name: Neo.mjs
+  npm: neo.mjs
+  github: neomjs/neo
+  homepageUrl: https://neomjs.com/
+  patterns:
+    - neo.mjs
+    - neomjs
+    - neo mjs
